@@ -1,0 +1,17 @@
+# Real environment values
+.env
+
+# SSH keys and other private keys
+*.pem
+*.key
+
+# Generated WIF config (contains real project number and service account)
+wif-config.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
